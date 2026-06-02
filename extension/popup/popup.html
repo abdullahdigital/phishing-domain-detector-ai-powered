@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">AI Defense</div>
+            <div id="status-badge" class="badge">Checking...</div>
+        </header>
+        
+        <main>
+            <div class="toggle-container">
+                <span id="toggle-label">Protection Enabled</span>
+                <label class="switch">
+                    <input type="checkbox" id="protection-toggle" checked>
+                    <span class="slider round"></span>
+                </label>
+            </div>
+
+            <div class="score-section">
+                <div class="risk-circle">
+                    <span id="risk-value">0</span>%
+                    <div class="risk-label">Risk Score</div>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <ul id="findings-list">
+                    <li>Scanning site...</li>
+                </ul>
+            </div>
+        </main>
+
+        <footer>
+            <button id="refresh-btn">Re-Scan Page</button>
+        </footer>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>

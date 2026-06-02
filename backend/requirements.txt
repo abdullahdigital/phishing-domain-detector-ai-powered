@@ -1,0 +1,13 @@
+FASTAPI==0.109.0
+uvicorn==0.27.0
+python-dotenv==1.0.1
+requests==2.31.0
+pydantic==2.6.1
+beautifulsoup4==4.12.3
+scikit-learn==1.4.0
+confusable_homoglyphs==3.3.1
+pillow==10.2.0
+opencv-python-headless==4.9.0.80
+numpy==1.26.4
+google-generativeai==0.8.3
+groq>=0.11.0

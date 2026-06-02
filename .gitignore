@@ -1,0 +1,58 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+backend/venv/
+venv/
+.venv/
+env/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+!.env.example
+backend/.env
+!backend/.env.example
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Logs & Temp
+# =========================
+*.log
+*.tmp
+*.bak
+
+# =========================
+# Chrome Extension
+# =========================
+# Don't ignore extension files, but ignore any build artifacts
+extension/*.crx
+extension/*.pem
+extension/*.zip
